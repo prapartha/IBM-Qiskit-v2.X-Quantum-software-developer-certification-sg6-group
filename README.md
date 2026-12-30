@@ -9,6 +9,13 @@ The goal of this repository is to organize all useful materials in one place for
 
 ---
 
+# Start Here
+
+- [Preparation tips](PREPARATION_TIPS.md): booking, what to study first, and what to keep in memory
+- [Practice app](practice-app/): a diagnostic, three mock exams, a picture quiz and drills (unofficial)
+
+---
+
 # Official Certification Resource
 
 Main certification page:
@@ -43,6 +50,10 @@ These include:
 # Practice Repositories
 
 Community practice resources for the certification.
+
+### Practice Exam by clausia
+https://github.com/clausia/qiskit-v2.x-cert-practice-exam/blob/main/practice-exam-1.md  
+Community practice exam.
 
 ### Practice Examples
 https://github.com/alanspace/qiskit_certification_examples  
